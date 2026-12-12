@@ -941,6 +941,37 @@
         "images/places/hectors-cantina/5.jpg"
       ],
       "photoCredit": "Yelp reviewers"
+    },
+    {
+      "id": "wendys",
+      "name": "Wendy's",
+      "category": "Burgers",
+      "price": "$",
+      "tier": "quick",
+      "rating": 8.4,
+      "comments": [
+        "Insane value for the price.",
+        "Always good, with quick, consistent service and quality."
+      ],
+      "tags": [
+        "Fast Food",
+        "Drive-Thru",
+        "Great Value"
+      ],
+      "added": "2026-12-12T12:00:00",
+      "blurb": "Fast food burger chain on South College Street in Auburn, known for square fresh-beef patties, Frosty desserts, chili and breakfast. Dine-in, drive-thru and mobile ordering.",
+      "address": "1714 S College St, Auburn, AL 36832",
+      "area": "South College",
+      "lat": 32.5718953,
+      "lng": -85.5002982,
+      "website": "https://locations.wendys.com/united-states/al/auburn/1714-s-college-street",
+      "hours": "Daily 10am-12am",
+      "photos": [
+        "images/places/wendys/1.jpg",
+        "images/places/wendys/2.jpg",
+        "images/places/wendys/3.jpg"
+      ],
+      "photoCredit": "Wendy's"
     }
   ]
 }
